@@ -5,7 +5,7 @@
 #   docker build -t care-finder .
 #   docker run --rm -p 3000:3000 -e SECRET_KEY_BASE=$(openssl rand -hex 64) -e DB_HOST=... -e DB_PREPARE_ON_BOOT=1 care-finder
 
-ARG RUBY_VERSION=4.0.9
+ARG RUBY_VERSION=4.0.10
 ARG NODE_VERSION=24.22.1
 
 # --- JS / CSS のビルド（Node はこの段階だけで使い、最終イメージには入れない） ---

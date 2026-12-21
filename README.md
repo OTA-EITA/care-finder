@@ -100,7 +100,7 @@ flowchart LR
 
 ## 手元で動かす
 
-必要なもの: Ruby 4.0.9（`.ruby-version`）、Node.js 24.22.1（`.node-version`）、Docker
+必要なもの: Ruby 4.0.10（`.ruby-version`）、Node.js 24.22.1（`.node-version`）、Docker
 
 ```sh
 docker compose up -d                 # MySQL 8.0（3307 番）と Redis（6380 番）
